@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Go Hypercube</title>
+  <defs><radialGradient id="cube-glow"><stop stop-color="#6bf5df" stop-opacity=".22"/><stop offset="1" stop-color="#6bf5df" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="200" cy="200" r="198" fill="url(#cube-glow)"/>
+  <g stroke="#6bf5df" stroke-width="1">
+    <path d="m200 36 142 82v164l-142 82-142-82V118zM58 118l142 82 142-82M200 200v164"/>
+    <path d="m200 112 76 44v88l-76 44-76-44v-88zM124 156l76 44 76-44M200 200v88"/>
+    <path d="M200 36v76M58 118l66 38M342 118l-66 38M58 282l66-38M342 282l-66-38M200 364v-76"/>
+  </g>
+  <g fill="#6bf5df"><circle cx="200" cy="36" r="3"/><circle cx="58" cy="118" r="3"/><circle cx="342" cy="118" r="3"/><circle cx="200" cy="200" r="4"/><circle cx="200" cy="364" r="3"/></g>
+  <g stroke="#6bf5df" opacity=".25"><circle cx="200" cy="200" r="174" stroke-dasharray="2 10"/><path d="M200 0v22M200 378v22M0 200h22M378 200h22"/></g>
+</svg>
